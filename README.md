@@ -13,7 +13,6 @@
 </div>
 
 ## About Me
-## About Me
 
 I'm an Information Technology diploma student at **Institut Teknologi Del** with hands-on academic and research experience in software engineering, backend development, and full-stack application development.
 
