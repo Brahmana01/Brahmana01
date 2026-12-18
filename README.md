@@ -6,7 +6,13 @@
 
   <img src="./assets/typing.svg" width="100%" alt="Building software, developing backend and full-stack applications, and learning AI" />
 </div>
+<div align="center">
+  <a href="https://www.youtube.com/watch?v=9JdugskAcS0">
+    <img src="https://img.shields.io/badge/♫_Play-Cant_del_Barça-A50044?style=for-the-badge&logo=youtube&logoColor=white" />
+  </a>
+</div>
 
+## About Me
 ## About Me
 
 I'm an Information Technology diploma student at **Institut Teknologi Del** with hands-on academic and research experience in software engineering, backend development, and full-stack application development.
@@ -64,5 +70,4 @@ I'm an Information Technology diploma student at **Institut Teknologi Del** with
 
 <img src="./assets/footer.svg" width="100%" alt="Passion. Discipline. Consistency. Always learning. Always building." />
 
-[![Play Cant del Barça](https://img.shields.io/badge/▶_Play-Cant_del_Barça-A50044?style=for-the-badge&logo=youtube)](https://www.youtube.com/watch?v=9JdugskAcS0)
 
