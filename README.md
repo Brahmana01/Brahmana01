@@ -63,3 +63,5 @@ I'm an Information Technology diploma student at **Institut Teknologi Del** with
 <a href="https://www.fcbarcelona.com/"><img src="./assets/beyond.svg" width="100%" alt="FC Barcelona supporter, Lionel Messi admirer and One Piece fan — Red-Haired Shanks" /></a>
 
 <img src="./assets/footer.svg" width="100%" alt="Passion. Discipline. Consistency. Always learning. Always building." />
+
+[![Play Cant del Barça](https://img.shields.io/badge/▶_Play-Cant_del_Barça-A50044?style=for-the-badge&logo=youtube)](https://www.youtube.com/watch?v=9JdugskAcS0)
