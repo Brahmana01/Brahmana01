@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 420" width="1200" height="420" role="img"><defs>
+<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#07152d"/><stop offset=".52" stop-color="#122958"/><stop offset="1" stop-color="#610d35"/></linearGradient>
+<linearGradient id="garnet" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#ec315d"/><stop offset="1" stop-color="#600d31"/></linearGradient>
+<linearGradient id="gold" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#fff0b5"/><stop offset="1" stop-color="#e0a74c"/></linearGradient>
+<pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse"><path d="M24 0H0V24" fill="none" stroke="#b9cfff" stroke-opacity=".055"/></pattern>
+<clipPath id="rounded"><rect width="1200" height="420" rx="25"/></clipPath>
+</defs><title>Brahmana Purba — The Blaugrana Developer</title><desc>Dark navy and garnet design, gold accents and an original anime-inspired red-haired adventurer against abstract stadium lights.</desc>
+<g clip-path="url(#rounded)">
+<rect width="1200" height="420" fill="url(#bg)"/>
+<rect width="1200" height="420" fill="url(#grid)"/>
+<path d="M540 420L860 0H1057L730 420Z" fill="#116ccd" opacity=".18"/>
+<path d="M760 420L1080 0H1200V108L966 420Z" fill="#b91445" opacity=".38"/>
+<path d="M850 420L1170 0M900 420L1200 21" stroke="#f3cf7a" stroke-width="1.5" opacity=".35"/>
+<circle cx="1002" cy="198" r="174" fill="#102344" stroke="#d6a95b" stroke-width="1.2" opacity=".88"/>
+<circle cx="1002" cy="198" r="154" fill="none" stroke="#e7bb6c" stroke-opacity=".35" stroke-dasharray="3 8"/>
+<circle cx="1002" cy="198" r="118" fill="#24335b" opacity=".75"/>
+<path d="M850 142Q1000 40 1154 142M828 179Q1001 67 1178 179M836 291Q1000 231 1173 291" fill="none" stroke="#cedfff" stroke-opacity=".18" stroke-width="2"/>
+<g fill="#fee8ad" opacity=".7"><circle cx="887" cy="111" r="3"/><circle cx="908" cy="99" r="2"/><circle cx="1090" cy="99" r="2"/><circle cx="1114" cy="112" r="3"/><circle cx="1130" cy="126" r="2"/></g>
+<!-- Original abstract manga portrait -->
+<path d="M793 420Q808 371 863 348L911 326L920 286L1017 274L1045 324Q1140 346 1184 420Z" fill="#050d23" stroke="#b68c54" stroke-width="2"/>
+<path d="M854 360L917 323L966 375L997 350L1043 319L1110 351L1082 420H842Z" fill="#162642"/>
+<path d="M919 321L932 280L1010 270L1025 327L994 365L962 369Z" fill="#c58a6b" stroke="#101827" stroke-width="4"/>
+<path d="M939 307L992 297L1019 323L996 350Z" fill="#8e4d4f"/>
+<path d="M904 219Q880 179 903 149Q918 100 968 97Q1039 83 1073 143Q1096 187 1061 232L1040 279Q1016 313 976 322Q935 312 915 271Z" fill="#e5aa86" stroke="#0a1328" stroke-width="5"/>
+<path d="M981 160L1009 153L1048 178L1054 232L1035 277L1016 300L978 313L984 272L1000 249L991 233Z" fill="#bc7f67"/>
+<path d="M904 226Q888 213 894 196L909 196M1055 220Q1077 208 1073 193L1060 191" fill="#ce9579" stroke="#142036" stroke-width="4"/>
+<!-- angular red hair with motion -->
+<path d="M889 210L878 184L887 155L874 161L898 125L891 112L923 112L916 91L953 95L966 75L989 90L1020 74L1030 96L1061 99L1057 118L1087 139L1074 149L1091 179L1072 211L1062 184L1050 155L1030 150L1019 183L1003 155L975 181L977 158L949 183L941 165L923 207L914 185L906 231Z" fill="#8b1737" stroke="#110f27" stroke-width="5" stroke-linejoin="round"/>
+<path d="M891 161L927 128L953 121L938 150L977 122L1005 113L986 146L1030 116L1061 146L1039 136L1019 163L1004 141L970 165L974 145L941 170L945 147L917 187Z" fill="url(#garnet)"/>
+<path d="M905 142L944 110L971 105M989 107L1022 99L1052 127" stroke="#f7656e" stroke-width="3" opacity=".65" fill="none" stroke-linecap="round"/>
+<!-- minimalist face -->
+<path d="M924 221L948 217L963 226M1000 226L1022 216L1043 220" stroke="#29182b" stroke-width="5" fill="none" stroke-linecap="round"/>
+<path d="M930 229L947 232L958 228M1006 228L1020 230L1036 225" stroke="#222438" stroke-width="2.5" fill="none"/>
+<path d="M980 233L971 258L985 260M959 278Q980 283 1003 273" fill="none" stroke="#8e504e" stroke-width="3" stroke-linecap="round"/>
+<path d="M925 327L965 374L934 402L909 366L876 384L861 420H802Q820 374 873 346Z" fill="#080f24"/>
+<path d="M1038 322L998 372L1028 395L1049 363L1097 385L1119 420H1194Q1160 376 1112 350Z" fill="#080f24"/>
+<path d="M918 326L960 372L938 392M1039 324L1002 371L1026 389" stroke="#d6a95b" stroke-width="2.2" fill="none" opacity=".8"/>
+<path d="M782 413Q910 378 1043 411" fill="none" stroke="#e14863" stroke-width="2" opacity=".7"/>
+<!-- text and program identity -->
+<rect x="48" y="42" width="270" height="33" rx="16.5" fill="#0b1932" stroke="#d9b46f" stroke-opacity=".65"/>
+<circle cx="66" cy="58.5" r="4.5" fill="#e0b66a"/>
+<text x="80" y="64" fill="#f5d99a" font-family="Arial,sans-serif" font-size="12" font-weight="700" letter-spacing="1.8">THE BLAUGRANA DEVELOPER</text>
+<text x="48" y="141" font-family="Arial,sans-serif" font-size="57" font-weight="800" fill="#fff">Brahmana</text>
+<text x="48" y="207" font-family="Arial,sans-serif" font-size="73" font-weight="800" fill="url(#gold)">Purba.</text>
+<rect x="51" y="232" width="55" height="5" rx="2.5" fill="#de3157"/><rect x="112" y="232" width="55" height="5" rx="2.5" fill="#3e88ed"/><rect x="173" y="232" width="24" height="5" rx="2.5" fill="#e8c078"/>
+<text x="49" y="274" font-family="Arial,sans-serif" font-size="27" font-weight="700" fill="#f2f5ff">Building beyond boundaries.</text>
+<text x="49" y="310" font-family="Arial,sans-serif" font-size="17.5" fill="#b6c8e6">Software Engineering · Backend · Full-Stack</text>
+<text x="49" y="337" font-family="Arial,sans-serif" font-size="17.5" fill="#b6c8e6">Exploring Artificial Intelligence</text>
+<text x="50" y="386" font-family="Arial,sans-serif" font-size="13" letter-spacing="2.3" fill="#e7bc70" font-weight="700">INFORMATION TECHNOLOGY  /  INSTITUT TEKNOLOGI DEL</text>
+</g><rect x="1" y="1" width="1198" height="418" rx="24" fill="none" stroke="#b89055" stroke-opacity=".65" stroke-width="2"/></svg>
