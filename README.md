@@ -47,7 +47,7 @@ I'm an Information Technology diploma student at **Institut Teknologi Del** with
   <tr>
     <td width="28%" align="center"><a href="https://github.com/Brahmana01/jaga-web"><img src="./assets/project-jaga.svg" alt="JAGA digital safety platform" width="100%" /></a></td>
     <td>
-      <strong><a href="https://github.com/Brahmana01/jaga-web">JAGA — Digital Safety Platform</a></strong><br/>
+      <strong><a href="https://github.com/Brahmana01/jaga.git">JAGA — Digital Safety Platform</a></strong><br/>
       Web platform designed to support online fraud prevention, risk assessment, reporting, digital safety education, and victim support, with an AI chatbot component.<br/><br/>
       <code>React</code> <code>JavaScript</code> <code>Go</code> <code>PostgreSQL</code> <code>Vite</code> <code>REST API</code> <code>Gemini API</code><br/><br/>
       <a href="https://github.com/Brahmana01/jaga">Backend repository</a> · <a href="https://github.com/Brahmana01/jaga-web">Web repository</a>
